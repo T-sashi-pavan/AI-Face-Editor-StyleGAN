@@ -1,4 +1,8 @@
 # Byte-compiled / optimized / DLL files
+pretrained_models/
+*.pt
+*.pth
+*.dat
 __pycache__/
 *.py[cod]
 *$py.class
