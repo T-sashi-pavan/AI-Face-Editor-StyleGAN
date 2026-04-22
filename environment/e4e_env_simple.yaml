@@ -1,0 +1,21 @@
+name: e4e_env
+channels:
+  - defaults
+dependencies:
+  - python=3.8
+  - pip
+  - numpy
+  - pillow
+  - scipy
+  - scikit-image
+  - opencv
+  - matplotlib
+  - tqdm
+  - pip:
+    - torch==1.9.0
+    - torchvision==0.10.0
+    - pytorch-lightning==0.7.1
+    - tensorboard
+    - tensorboardx
+    - pyyaml
+    - pyaml

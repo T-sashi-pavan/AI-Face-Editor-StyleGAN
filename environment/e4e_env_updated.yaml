@@ -1,0 +1,28 @@
+name: e4e_env
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.8
+  - pip
+  - pytorch::pytorch::cpuonly
+  - pytorch::torchvision::cpuonly
+  - pytorch::pytorch-cuda=11.8
+  - pytorch::pytorch::cuda-runtime=11.8
+  - pillow
+  - numpy
+  - scipy
+  - scikit-image
+  - opencv
+  - matplotlib
+  - tqdm
+  - pytorch-lightning
+  - pip:
+    - pyyaml
+    - torch==1.9.0
+    - torchvision==0.10.0
+    - tensorboard
+    - tensorboardx
+    - pyaml
+    - lpips
